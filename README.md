@@ -9,6 +9,16 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 - **Clear issues** — reproducible steps, acceptance criteria, and `good first issue` labels so anyone can join.
 - **Working software over big promises** — ship something you can run in one command.
 
+## Projects
+
+| Project | What it does | Good first issue |
+| --- | --- | --- |
+| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [good first issue](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) |
+| [oss-issue-scout](https://github.com/nyx60002/oss-issue-scout) | Scores & surfaces the most valuable GitHub issues to work on next, with filters for language, difficulty and impact. | [good first issue](https://github.com/nyx60002/oss-issue-scout/labels/good%20first%20issue) |
+| [defi-fund](https://github.com/nyx60002/defi-fund) | Small, dependency-free fund-distribution helpers for community / commons budgets. | [good first issue](https://github.com/nyx60002/defi-fund/labels/good%20first%20issue) |
+| [pypdf](https://github.com/nyx60002/pypdf) | Python library for splitting, merging, cropping and transforming PDFs. | [good first issue](https://github.com/nyx60002/pypdf/labels/good%20first%20issue) |
+| [repoprs](https://github.com/nyx60002/repoprs) | Repository-level PR review / status tooling. | [good first issue](https://github.com/nyx60002/repoprs/labels/good%20first%20issue) |
+
 ## Current project
 
 [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) — a dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones.
