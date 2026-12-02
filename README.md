@@ -39,7 +39,7 @@ Looking for a first contribution? Start with one of its [`good first issue`](htt
 Both of my recent external contributions landed in the projects below:
 
 - [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — a dependency-free PDF manipulation library (PRs: #4569, #4536, #4534, #4495, #4449).
-- [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver.
+- [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver. Contributions (PR: [#1372](https://github.com/cubrid-lab/pycubrid/pull/1372)).
 
 ## Contact
 
