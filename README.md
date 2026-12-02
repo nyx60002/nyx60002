@@ -8,16 +8,17 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 - **Tiny surface area** — prefer the standard library over a dependency tree.
 - **Clear issues** — reproducible steps, acceptance criteria, and `good first issue` labels so anyone can join.
 - **Working software over big promises** — ship something you can run in one command.
+- **Auditability** — every decision, release, and security boundary is visible in the repo.
 
 ## Projects
 
 | Project | What it does | Good first issue |
 | --- | --- | --- |
 | [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [good first issue](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) |
+| [subcent](https://github.com/nyx60002/subcent) | Programmable spend guardrails & semantic audit logging for autonomous AI agents. Zero-dependency, fail-closed spend caps. | [good first issue](https://github.com/nyx60002/subcent/labels/good%20first%20issue) |
 | [oss-issue-scout](https://github.com/nyx60002/oss-issue-scout) | Scores & surfaces the most valuable GitHub issues to work on next, with filters for language, difficulty and impact. | [good first issue](https://github.com/nyx60002/oss-issue-scout/labels/good%20first%20issue) |
-| [defi-fund](https://github.com/nyx60002/defi-fund) | Small, dependency-free fund-distribution helpers for community / commons budgets. | [good first issue](https://github.com/nyx60002/defi-fund/labels/good%20first%20issue) |
-| [pypdf](https://github.com/nyx60002/pypdf) | Python library for splitting, merging, cropping and transforming PDFs. | [good first issue](https://github.com/nyx60002/pypdf/labels/good%20first%20issue) |
-| [repoprs](https://github.com/nyx60002/repoprs) | Repository-level PR review / status tooling. | [good first issue](https://github.com/nyx60002/repoprs/labels/good%20first%20issue) |
+| [defi-fund](https://github.com/nyx60002/defi-fund) | Portfolio management with BTC as unit of account; fund-distribution helpers for community / commons budgets. | [good first issue](https://github.com/nyx60002/defi-fund/labels/good%20first%20issue) |
+| [pycubrid](https://github.com/nyx60002/pycubrid) | Pure-Python DB-API 2.0 driver for the CUBRID database. No C extensions, implements PEP 249. | [good first issue](https://github.com/nyx60002/pycubrid/labels/good%20first%20issue) |
 
 ## Current project
 
@@ -32,6 +33,13 @@ Looking for a first contribution? Start with one of its [`good first issue`](htt
 3. Write the minimal code that passes, then refactor.
 4. Run the full suite and verify remote state (CI, merges) before claiming done.
 5. Link every issue, commit and PR I mention.
+
+## Third-party contributions
+
+Both of my recent external contributions landed in the projects below:
+
+- [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — a dependency-free PDF manipulation library (PRs: #4569, #4536, #4534, #4495, #4449).
+- [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver.
 
 ## Contact
 
