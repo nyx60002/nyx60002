@@ -25,7 +25,9 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 Ready-made, scoped `good first issue` labels are on every project above. A few current ones:
 
 - [pygrit #9 — Timeouts para testes](https://github.com/nyx60002/pygrit/issues/9) (hang prevention)
+- [pygrit #10 — `discover()` reportar módulos ignorados](https://github.com/nyx60002/pygrit/issues/10) (feature, TDD)
 - [gh-pr-audit #38 — `--only-stale`](https://github.com/nyx60002/gh-pr-audit/issues/38) (feature, automação)
+- [gh-pr-audit #39 — `fetch_checks` trata timeouts](https://github.com/nyx60002/gh-pr-audit/issues/39) (bug, TDD)
 - [cubrid-lab/pycubrid #1290 — clarear efeitos persistentes no recipe SQLAlchemy](https://github.com/cubrid-lab/pycubrid/issues/1290) (docs)
 - [subcent-si/subcent #7 — cobertura de testes do CLI](https://github.com/subcent-si/subcent/issues/7) (testes)
 
@@ -46,7 +48,7 @@ Security: aberto em [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid
 ## Third-party contributions
 
 - [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver. [PR #1372](https://github.com/cubrid-lab/pycubrid/pull/1372) (merged).
-- [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — PDF manipulation library. [PR #4577](https://github.com/py-pdf/pypdf/pull/4577) (open, CI green, awaiting maintainer review).
+- [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — PDF manipulation library. [PR #4524](https://github.com/py-pdf/pypdf/pull/4524) (open, 19 checks green, awaiting maintainer review).
 
 ## Contact
 
