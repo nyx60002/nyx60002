@@ -14,23 +14,22 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 
 | Project | What it does | Good first issue |
 | --- | --- | --- |
-| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [good first issue](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) |
-| [subcent](https://github.com/nyx60002/subcent) | Programmable spend guardrails & semantic audit logging for autonomous AI agents. Zero-dependency, fail-closed spend caps. | [good first issue](https://github.com/nyx60002/subcent/labels/good%20first%20issue) |
-| [oss-issue-scout](https://github.com/nyx60002/oss-issue-scout) | Scores & surfaces the most valuable GitHub issues to work on next, with filters for language, difficulty and impact. | [good first issue](https://github.com/nyx60002/oss-issue-scout/labels/good%20first%20issue) |
-| [pygrit](https://github.com/nyx60002/pygrit) | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [good first issue](https://github.com/nyx60002/pygrit/labels/good%20first%20issue) |
-| [pycubrid](https://github.com/nyx60002/pycubrid) | Pure-Python DB-API 2.0 driver for the CUBRID database. No C extensions, implements PEP 249. | [good first issue](https://github.com/nyx60002/pycubrid/labels/good%20first%20issue) |
+| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) *(original)* | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [good first issue](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) |
+| [pygrit](https://github.com/nyx60002/pygrit) *(original)* | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [good first issue](https://github.com/nyx60002/pygrit/labels/good%20first%20issue) |
+| [oss-issue-scout](https://github.com/Yong-yuan-X/oss-issue-scout) *(upstream; [my fork](https://github.com/nyx60002/oss-issue-scout))* | Scores & surfaces the most valuable GitHub issues to work on next. | [open issues](https://github.com/Yong-yuan-X/oss-issue-scout/issues) |
+| [subcent](https://github.com/subcent-si/subcent) *(upstream; [my fork](https://github.com/nyx60002/subcent))* | Programmable spend guardrails & semantic audit logging for autonomous AI agents. | [#7 — test coverage for the CLI](https://github.com/subcent-si/subcent/issues/7) |
+| [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) *(upstream; [my fork](https://github.com/nyx60002/pycubrid))* | Pure-Python DB-API 2.0 driver for the CUBRID database. | [good first issue](https://github.com/cubrid-lab/pycubrid/labels/good%20first%20issue) |
 
 ## Open for first-timers
 
 Ready-made, scoped `good first issue` labels are on every project above. A few current ones:
 
 - [pygrit #9 — Timeouts para testes](https://github.com/nyx60002/pygrit/issues/9) (hang prevention)
-- [oss-issue-scout #9 — Tabela desalinhada com caracteres largos](https://github.com/nyx60002/oss-issue-scout/issues/9) (CJK/emoji alignment)
-- [oss-issue-scout #11 — `--min-score` no backfill](https://github.com/nyx60002/oss-issue-scout/issues/11) (bug, TDD)
 - [gh-pr-audit #38 — `--only-stale`](https://github.com/nyx60002/gh-pr-audit/issues/38) (feature, automação)
-- [subcent #6 — Testes de concorrência do guard de gasto](https://github.com/nyx60002/subcent/issues/6) (threads/processes)
+- [cubrid-lab/pycubrid #1290 — clarear efeitos persistentes no recipe SQLAlchemy](https://github.com/cubrid-lab/pycubrid/issues/1290) (docs)
+- [subcent-si/subcent #7 — cobertura de testes do CLI](https://github.com/subcent-si/subcent/issues/7) (testes)
 
-Security: [subcent #7 — modelo de ameaças e integridade do log de auditoria](https://github.com/nyx60002/subcent/issues/7) (documentação/design).
+Security: aberto em [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid/issues) e [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit/issues).
 
 ## Current project
 
