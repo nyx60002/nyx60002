@@ -27,9 +27,11 @@ Ready-made, scoped `good first issue` labels are on every project above. A few c
 
 - [pygrit #9 — Timeouts para testes](https://github.com/nyx60002/pygrit/issues/9) (hang prevention)
 - [oss-issue-scout #9 — Tabela desalinhada com caracteres largos](https://github.com/nyx60002/oss-issue-scout/issues/9) (CJK/emoji alignment)
+- [oss-issue-scout #11 — `--min-score` no backfill](https://github.com/nyx60002/oss-issue-scout/issues/11) (bug, TDD)
+- [gh-pr-audit #38 — `--only-stale`](https://github.com/nyx60002/gh-pr-audit/issues/38) (feature, automação)
 - [subcent #6 — Testes de concorrência do guard de gasto](https://github.com/nyx60002/subcent/issues/6) (threads/processes)
 
-Security: [subcent #7 — modelo de ameaças e integridade do log de auditoria](https://github.com/nyx60002/subcent/issues/7) (documentação/design).
+Security: [subcent #7 — modelo de ameaças e integridade do log de auditoria](https://github.com/nyx60002/subcent/issues/7) (documentação/design); [defi-fund #17 — redação de chaves em logs](https://github.com/nyx60002/defi-fund/issues/17) (redação de segredos, TDD).
 
 ## Current project
 
