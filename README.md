@@ -1,6 +1,6 @@
 # Hi, I'm nyx60002 👋
 
-Open-source developer focused on **small, useful, dependency-free tools** that make day-to-day developer work calmer.
+Open-source developer focused on **small, useful, dependency-free tools** that make day-to-day developer work calmer — especially around GitHub workflow, issue discovery, and spend guardrails for autonomous agents.
 
 ## What I care about
 
@@ -17,14 +17,21 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 | [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [good first issue](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) |
 | [subcent](https://github.com/nyx60002/subcent) | Programmable spend guardrails & semantic audit logging for autonomous AI agents. Zero-dependency, fail-closed spend caps. | [good first issue](https://github.com/nyx60002/subcent/labels/good%20first%20issue) |
 | [oss-issue-scout](https://github.com/nyx60002/oss-issue-scout) | Scores & surfaces the most valuable GitHub issues to work on next, with filters for language, difficulty and impact. | [good first issue](https://github.com/nyx60002/oss-issue-scout/labels/good%20first%20issue) |
+| [pygrit](https://github.com/nyx60002/pygrit) | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [good first issue](https://github.com/nyx60002/pygrit/labels/good%20first%20issue) |
 | [defi-fund](https://github.com/nyx60002/defi-fund) | Portfolio management with BTC as unit of account; fund-distribution helpers for community / commons budgets. | [good first issue](https://github.com/nyx60002/defi-fund/labels/good%20first%20issue) |
 | [pycubrid](https://github.com/nyx60002/pycubrid) | Pure-Python DB-API 2.0 driver for the CUBRID database. No C extensions, implements PEP 249. | [good first issue](https://github.com/nyx60002/pycubrid/labels/good%20first%20issue) |
 
+## Open for first-timers
+
+Ready-made, scoped `good first issue` labels are on every project above. A few current ones:
+
+- [pygrit #9 — Timeouts para testes](https://github.com/nyx60002/pygrit/issues/9) (hang prevention)
+- [oss-issue-scout #9 — Tabela desalinhada com caracteres largos](https://github.com/nyx60002/oss-issue-scout/issues/9) (CJK/emoji alignment)
+- [subcent #6 — Testes de concorrência do guard de gasto](https://github.com/nyx60002/subcent/issues/6) (threads/processes)
+
 ## Current project
 
-[gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) — a dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones.
-
-Looking for a first contribution? Start with one of its [`good first issue`](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) items.
+[pygrit](https://github.com/nyx60002/pygrit) — a zero-dependency test-lab harness (discovers and runs sync + async tests, classes with `setUp`/`tearDown`, resilient to broken modules).
 
 ## How I work
 
@@ -36,10 +43,8 @@ Looking for a first contribution? Start with one of its [`good first issue`](htt
 
 ## Third-party contributions
 
-Both of my recent external contributions landed in the projects below:
-
-- [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — a dependency-free PDF manipulation library (PRs: #4569, #4536, #4534, #4495, #4449).
-- [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver. Contributions (PR: [#1372](https://github.com/cubrid-lab/pycubrid/pull/1372)).
+- [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver. [PR #1372](https://github.com/cubrid-lab/pycubrid/pull/1372) (merged).
+- [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — PDF manipulation library. [PR #4577](https://github.com/py-pdf/pypdf/pull/4577) (open, CI green, awaiting maintainer review).
 
 ## Contact
 
