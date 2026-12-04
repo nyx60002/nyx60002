@@ -18,7 +18,6 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 | [subcent](https://github.com/nyx60002/subcent) | Programmable spend guardrails & semantic audit logging for autonomous AI agents. Zero-dependency, fail-closed spend caps. | [good first issue](https://github.com/nyx60002/subcent/labels/good%20first%20issue) |
 | [oss-issue-scout](https://github.com/nyx60002/oss-issue-scout) | Scores & surfaces the most valuable GitHub issues to work on next, with filters for language, difficulty and impact. | [good first issue](https://github.com/nyx60002/oss-issue-scout/labels/good%20first%20issue) |
 | [pygrit](https://github.com/nyx60002/pygrit) | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [good first issue](https://github.com/nyx60002/pygrit/labels/good%20first%20issue) |
-| [defi-fund](https://github.com/nyx60002/defi-fund) | Portfolio management with BTC as unit of account; fund-distribution helpers for community / commons budgets. | [good first issue](https://github.com/nyx60002/defi-fund/labels/good%20first%20issue) |
 | [pycubrid](https://github.com/nyx60002/pycubrid) | Pure-Python DB-API 2.0 driver for the CUBRID database. No C extensions, implements PEP 249. | [good first issue](https://github.com/nyx60002/pycubrid/labels/good%20first%20issue) |
 
 ## Open for first-timers
@@ -31,7 +30,7 @@ Ready-made, scoped `good first issue` labels are on every project above. A few c
 - [gh-pr-audit #38 — `--only-stale`](https://github.com/nyx60002/gh-pr-audit/issues/38) (feature, automação)
 - [subcent #6 — Testes de concorrência do guard de gasto](https://github.com/nyx60002/subcent/issues/6) (threads/processes)
 
-Security: [subcent #7 — modelo de ameaças e integridade do log de auditoria](https://github.com/nyx60002/subcent/issues/7) (documentação/design); [defi-fund #17 — redação de chaves em logs](https://github.com/nyx60002/defi-fund/issues/17) (redação de segredos, TDD).
+Security: [subcent #7 — modelo de ameaças e integridade do log de auditoria](https://github.com/nyx60002/subcent/issues/7) (documentação/design).
 
 ## Current project
 
