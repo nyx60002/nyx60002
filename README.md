@@ -25,7 +25,6 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 Ready-made, scoped `good first issue` labels are on every project above. A few current ones:
 
 - [pygrit #9 — Timeouts para testes](https://github.com/nyx60002/pygrit/issues/9) (hang prevention)
-- [gh-pr-audit #38 — `--only-stale`](https://github.com/nyx60002/gh-pr-audit/issues/38) (feature, automação)
 - [cubrid-lab/pycubrid #1290 — clarear efeitos persistentes no recipe SQLAlchemy](https://github.com/cubrid-lab/pycubrid/issues/1290) (docs)
 - [subcent-si/subcent #7 — cobertura de testes do CLI](https://github.com/subcent-si/subcent/issues/7) (testes)
 
