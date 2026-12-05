@@ -14,8 +14,8 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 
 | Project | What it does | Start here |
 | --- | --- | --- |
-| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) *(original)* | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [#44 — invalid `--limit`/`--days` silently produce an empty audit](https://github.com/nyx60002/gh-pr-audit/issues/44) · [label](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) |
-| [pygrit](https://github.com/nyx60002/pygrit) *(original)* | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [#13 — export `discover`](https://github.com/nyx60002/pygrit/issues/13) · [#14 — classes needing constructor args](https://github.com/nyx60002/pygrit/issues/14) · [#15 — async inside a running loop](https://github.com/nyx60002/pygrit/issues/15) · [#16 — `Summary` ignores caller counters](https://github.com/nyx60002/pygrit/issues/16) |
+| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) *(original)* | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [label](https://github.com/nyx60002/gh-pr-audit/labels/good%20first%20issue) · [issue #19 — CLI exit code/truncation](https://github.com/nyx60002/gh-pr-audit/issues/19) |
+| [pygrit](https://github.com/nyx60002/pygrit) *(original)* | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [#14 — classes needing constructor args](https://github.com/nyx60002/pygrit/issues/14) · [#15 — async inside a running loop](https://github.com/nyx60002/pygrit/issues/15) · [#16 — `Summary` ignores caller counters](https://github.com/nyx60002/pygrit/issues/16) · [#18 — CLI ignores unknown args](https://github.com/nyx60002/pygrit/issues/18) · [#19 — file roots silently empty](https://github.com/nyx60002/pygrit/issues/19) |
 | [oss-issue-scout](https://github.com/Yong-yuan-X/oss-issue-scout) *(upstream; [my fork](https://github.com/nyx60002/oss-issue-scout))* | Scores & surfaces the most valuable GitHub issues to work on next. | [#3 — improve the scoring mechanism](https://github.com/Yong-yuan-X/oss-issue-scout/issues/3) |
 | [subcent](https://github.com/subcent-si/subcent) *(upstream; [my fork](https://github.com/nyx60002/subcent))* | Programmable spend guardrails & semantic audit logging for autonomous AI agents. | [#7 — CLI test coverage](https://github.com/subcent-si/subcent/issues/7) |
 | [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) *(upstream; [my fork](https://github.com/nyx60002/pycubrid))* | Pure-Python DB-API 2.0 driver for the CUBRID database. | [good first issue](https://github.com/cubrid-lab/pycubrid/labels/good%20first%20issue) |
@@ -24,8 +24,9 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 
 Scoped issues with reproduction steps and acceptance criteria — all open at the time of writing:
 
-- [gh-pr-audit #44 — invalid `--limit`/`--days` accepted](https://github.com/nyx60002/gh-pr-audit/issues/44) (CLI validation)
-- [pygrit #13 — `from pygrit import *` is broken](https://github.com/nyx60002/pygrit/issues/13) (one-line fix + test)
+- [gh-pr-audit #19 — CLI exit code/JSON `incomplete` should reflect truncation](https://github.com/nyx60002/gh-pr-audit/issues/19) (API/CLI)
+- [pygrit #18 — unknown CLI args exit 0 with 0 tests](https://github.com/nyx60002/pygrit/issues/18) (CLI validation)
+- [pygrit #19 — `discover()` on a file returns nothing](https://github.com/nyx60002/pygrit/issues/19) (API)
 - [pygrit #14 — classes needing constructor args](https://github.com/nyx60002/pygrit/issues/14) (enhancement)
 - [pygrit #15 — async cases inside a running loop](https://github.com/nyx60002/pygrit/issues/15) (bug)
 - [pygrit #16 — `Summary` ignores provided counters](https://github.com/nyx60002/pygrit/issues/16) (API)
@@ -43,6 +44,8 @@ Scoped issues with reproduction steps and acceptance criteria — all open at th
 - [#48 — Nushell completion script](https://github.com/DomaAI/Codo/pull/48) (Codo, fixes [#39](https://github.com/DomaAI/Codo/issues/39))
 - [#20 — manifest/hook consistency tests](https://github.com/JTHCode/secretguard/pull/20) (secretguard, fixes [#4](https://github.com/JTHCode/secretguard/issues/4))
 - [#98 — happy numbers example on both engines](https://github.com/connabyss/trawl/pull/98) (trawl, fixes [#82](https://github.com/connabyss/trawl/issues/82))
+- [#49 — native pt-BR README review](https://github.com/DomaAI/Codo/pull/49) (Codo, fixes [#37](https://github.com/DomaAI/Codo/issues/37))
+- [#233 — pinned Ruff pre-commit hooks](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/233) (openbench-ai, refs [#84](https://github.com/lakshaychhaba0001-sys/openbench-ai/issues/84))
 
 ## How I work
 
@@ -55,7 +58,8 @@ Scoped issues with reproduction steps and acceptance criteria — all open at th
 ## Third-party contributions
 
 - [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver. [PR #1372](https://github.com/cubrid-lab/pycubrid/pull/1372) (merged), [PR #1376](https://github.com/cubrid-lab/pycubrid/pull/1376) (open).
-- [DomaAI/Codo](https://github.com/DomaAI/Codo) — single-file Python CLI for AI agents. [PR #48](https://github.com/DomaAI/Codo/pull/48) (open).
+- [DomaAI/Codo](https://github.com/DomaAI/Codo) — single-file Python CLI for AI agents. [PR #48](https://github.com/DomaAI/Codo/pull/48) and [PR #49](https://github.com/DomaAI/Codo/pull/49) (open).
+- [lakshaychhaba0001-sys/openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai) — LLM benchmarking platform. [PR #233](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/233) (open).
 - [JTHCode/secretguard](https://github.com/JTHCode/secretguard) — secret-blocking hooks for coding assistants. [PR #19](https://github.com/JTHCode/secretguard/pull/19) and [PR #20](https://github.com/JTHCode/secretguard/pull/20) (open).
 - [connabyss/trawl](https://github.com/connabyss/trawl) — stack language for hunting integer patterns. [PR #98](https://github.com/connabyss/trawl/pull/98) (open).
 - [subcent-si/subcent](https://github.com/subcent-si/subcent) — spend guardrails for agents. [PR #23](https://github.com/subcent-si/subcent/pull/23) (open).
