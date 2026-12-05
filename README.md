@@ -60,7 +60,7 @@ Scoped issues with reproduction steps and acceptance criteria — all open at th
 - [pranjalparmar/fastdocparse](https://github.com/pranjalparmar/fastdocparse) — schema-driven document extraction. [PR #104](https://github.com/pranjalparmar/fastdocparse/pull/104) (open).
 - [lakshaychhaba0001-sys/openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai) — LLM benchmarking platform. [PR #233](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/233) (open).
 - [JTHCode/secretguard](https://github.com/JTHCode/secretguard) — secret-blocking hooks. [PR #19](https://github.com/JTHCode/secretguard/pull/19), [#20](https://github.com/JTHCode/secretguard/pull/20), [#21](https://github.com/JTHCode/secretguard/pull/21) and [#26](https://github.com/JTHCode/secretguard/pull/26) (open).
-- [stelladream/textkit](https://github.com/stelladream/textkit) — tiny Korean-language text helpers. [PR #24](https://github.com/stelladream/textkit/pull/24) (open).
+- [stelladream/textkit](https://github.com/stelladream/textkit) — tiny Korean-language text helpers. [PR #24](https://github.com/stelladream/textkit/pull/24) (closed as a duplicate of [#23](https://github.com/stelladream/textkit/pull/23), which had green CI).
 - [subcent-si/subcent](https://github.com/subcent-si/subcent) — spend guardrails for agents. [PR #23](https://github.com/subcent-si/subcent/pull/23) (open).
 - [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — PDF manipulation library. [PR #4577](https://github.com/py-pdf/pypdf/pull/4577) (closed, not merged).
 
