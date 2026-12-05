@@ -42,6 +42,7 @@ Scoped issues with reproduction steps and acceptance criteria — all open at th
 - [#104 — roadmap links and baseline note](https://github.com/pranjalparmar/fastdocparse/pull/104) (fastdocparse, fixes [#98](https://github.com/pranjalparmar/fastdocparse/issues/98))
 - [#26 — marketplace manifest consistency test](https://github.com/JTHCode/secretguard/pull/26) (secretguard, fixes [#25](https://github.com/JTHCode/secretguard/issues/25))
 - [#24 — `word_count()` on any whitespace](https://github.com/stelladream/textkit/pull/24) (textkit, fixes [#1](https://github.com/stelladream/textkit/issues/1))
+- [#5 — skip checkout when already on main](https://github.com/TiagoMauricio/tmgit/pull/5) (tmgit, fixes [#4](https://github.com/TiagoMauricio/tmgit/issues/4))
 - [#233 — pinned Ruff pre-commit hooks](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/233) (openbench-ai, refs [#84](https://github.com/lakshaychhaba0001-sys/openbench-ai/issues/84))
 
 ## How I work
@@ -61,6 +62,7 @@ Scoped issues with reproduction steps and acceptance criteria — all open at th
 - [lakshaychhaba0001-sys/openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai) — LLM benchmarking platform. [PR #233](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/233) (open).
 - [JTHCode/secretguard](https://github.com/JTHCode/secretguard) — secret-blocking hooks. [PR #19](https://github.com/JTHCode/secretguard/pull/19), [#20](https://github.com/JTHCode/secretguard/pull/20), [#21](https://github.com/JTHCode/secretguard/pull/21) and [#26](https://github.com/JTHCode/secretguard/pull/26) (open).
 - [stelladream/textkit](https://github.com/stelladream/textkit) — tiny Korean-language text helpers. [PR #24](https://github.com/stelladream/textkit/pull/24) (closed as a duplicate of [#23](https://github.com/stelladream/textkit/pull/23), which had green CI).
+- [TiagoMauricio/tmgit](https://github.com/TiagoMauricio/tmgit) — opinionated git wrapper. [PR #5](https://github.com/TiagoMauricio/tmgit/pull/5) (open).
 - [subcent-si/subcent](https://github.com/subcent-si/subcent) — spend guardrails for agents. [PR #23](https://github.com/subcent-si/subcent/pull/23) (open).
 - [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — PDF manipulation library. [PR #4577](https://github.com/py-pdf/pypdf/pull/4577) (closed, not merged).
 
