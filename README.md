@@ -14,7 +14,7 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 
 | Project | What it does | Start here |
 | --- | --- | --- |
-| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) *(original)* | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [#47 — redact Bearer/query tokens](https://github.com/nyx60002/gh-pr-audit/issues/47) · [all issues](https://github.com/nyx60002/gh-pr-audit/issues) |
+| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) *(original)* | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [all issues](https://github.com/nyx60002/gh-pr-audit/issues) |
 | [pygrit](https://github.com/nyx60002/pygrit) *(original)* | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [#33 — timed-out cases keep daemon threads](https://github.com/nyx60002/pygrit/issues/33) · [all issues](https://github.com/nyx60002/pygrit/issues) |
 | [oss-issue-scout](https://github.com/Yong-yuan-X/oss-issue-scout) *(upstream; [my fork](https://github.com/nyx60002/oss-issue-scout))* | Scores & surfaces the most valuable GitHub issues to work on next. | [#34 — wide-character table alignment](https://github.com/Yong-yuan-X/oss-issue-scout/issues/34) · [#3 — scoring](https://github.com/Yong-yuan-X/oss-issue-scout/issues/3) |
 | [subcent](https://github.com/subcent-si/subcent) *(upstream; [my fork](https://github.com/nyx60002/subcent))* | Programmable spend guardrails & semantic audit logging for autonomous AI agents. | [#7 — CLI test coverage](https://github.com/subcent-si/subcent/issues/7) |
@@ -24,7 +24,6 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 
 Scoped issues with reproduction steps and acceptance criteria — all open at the time of writing:
 
-- [gh-pr-audit #47 — redact `Bearer` and `?token=` secrets in gh errors](https://github.com/nyx60002/gh-pr-audit/issues/47) (security, stdlib regex)
 - [pygrit #33 — timeout leaves daemon threads running](https://github.com/nyx60002/pygrit/issues/33) (API design)
 - [oss-issue-scout #34 — table alignment with CJK/emoji](https://github.com/Yong-yuan-X/oss-issue-scout/issues/34) (upstream, stdlib `unicodedata`)
 - [subcent-si/subcent #7 — CLI test coverage](https://github.com/subcent-si/subcent/issues/7) (tests; several PRs open, check before starting)
