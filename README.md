@@ -14,7 +14,7 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 
 | Project | What it does | Start here |
 | --- | --- | --- |
-| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) *(original)* | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [all issues](https://github.com/nyx60002/gh-pr-audit/issues) |
+| [gh-pr-audit](https://github.com/nyx60002/gh-pr-audit) *(original)* | Dependency-free CLI that finds every open GitHub PR involving you and flags the stale ones. | [#47 — redact Bearer/query tokens](https://github.com/nyx60002/gh-pr-audit/issues/47) · [all issues](https://github.com/nyx60002/gh-pr-audit/issues) |
 | [pygrit](https://github.com/nyx60002/pygrit) *(original)* | Test-lab harness — discovers and runs tests (sync + async, classes, setUp/tearDown) with zero dependencies. | [#33 — timed-out cases keep daemon threads](https://github.com/nyx60002/pygrit/issues/33) · [all issues](https://github.com/nyx60002/pygrit/issues) |
 | [oss-issue-scout](https://github.com/Yong-yuan-X/oss-issue-scout) *(upstream; [my fork](https://github.com/nyx60002/oss-issue-scout))* | Scores & surfaces the most valuable GitHub issues to work on next. | [#34 — wide-character table alignment](https://github.com/Yong-yuan-X/oss-issue-scout/issues/34) · [#3 — scoring](https://github.com/Yong-yuan-X/oss-issue-scout/issues/3) |
 | [subcent](https://github.com/subcent-si/subcent) *(upstream; [my fork](https://github.com/nyx60002/subcent))* | Programmable spend guardrails & semantic audit logging for autonomous AI agents. | [#7 — CLI test coverage](https://github.com/subcent-si/subcent/issues/7) |
@@ -24,6 +24,7 @@ Open-source developer focused on **small, useful, dependency-free tools** that m
 
 Scoped issues with reproduction steps and acceptance criteria — all open at the time of writing:
 
+- [gh-pr-audit #47 — redact `Bearer` and `?token=` secrets in gh errors](https://github.com/nyx60002/gh-pr-audit/issues/47) (security, stdlib regex)
 - [pygrit #33 — timeout leaves daemon threads running](https://github.com/nyx60002/pygrit/issues/33) (API design)
 - [oss-issue-scout #34 — table alignment with CJK/emoji](https://github.com/Yong-yuan-X/oss-issue-scout/issues/34) (upstream, stdlib `unicodedata`)
 - [subcent-si/subcent #7 — CLI test coverage](https://github.com/subcent-si/subcent/issues/7) (tests; several PRs open, check before starting)
@@ -39,6 +40,8 @@ Scoped issues with reproduction steps and acceptance criteria — all open at th
 - [#20 — manifest/hook consistency tests](https://github.com/JTHCode/secretguard/pull/20) (secretguard, fixes [#4](https://github.com/JTHCode/secretguard/issues/4))
 - [#21 — installation troubleshooting matrix](https://github.com/JTHCode/secretguard/pull/21) (secretguard, fixes [#3](https://github.com/JTHCode/secretguard/issues/3))
 - [#104 — roadmap links and baseline note](https://github.com/pranjalparmar/fastdocparse/pull/104) (fastdocparse, fixes [#98](https://github.com/pranjalparmar/fastdocparse/issues/98))
+- [#26 — marketplace manifest consistency test](https://github.com/JTHCode/secretguard/pull/26) (secretguard, fixes [#25](https://github.com/JTHCode/secretguard/issues/25))
+- [#24 — `word_count()` on any whitespace](https://github.com/stelladream/textkit/pull/24) (textkit, fixes [#1](https://github.com/stelladream/textkit/issues/1))
 - [#233 — pinned Ruff pre-commit hooks](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/233) (openbench-ai, refs [#84](https://github.com/lakshaychhaba0001-sys/openbench-ai/issues/84))
 
 ## How I work
@@ -54,11 +57,10 @@ Scoped issues with reproduction steps and acceptance criteria — all open at th
 - [cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid) — pure-Python CUBRID DB-API driver. [PR #1372](https://github.com/cubrid-lab/pycubrid/pull/1372) (merged), [PR #1376](https://github.com/cubrid-lab/pycubrid/pull/1376) (open).
 - [DomaAI/Codo](https://github.com/DomaAI/Codo) — single-file Python CLI for AI agents. [PR #48](https://github.com/DomaAI/Codo/pull/48) (open), [PR #49](https://github.com/DomaAI/Codo/pull/49) (merged).
 - [connabyss/trawl](https://github.com/connabyss/trawl) — stack language for integer hunts. [PR #98](https://github.com/connabyss/trawl/pull/98) was closed unmerged because issue #82 had already been claimed by another contributor.
-- [JTHCode/secretguard](https://github.com/JTHCode/secretguard) — secret-blocking hooks. [PR #21](https://github.com/JTHCode/secretguard/pull/21) (open).
 - [pranjalparmar/fastdocparse](https://github.com/pranjalparmar/fastdocparse) — schema-driven document extraction. [PR #104](https://github.com/pranjalparmar/fastdocparse/pull/104) (open).
 - [lakshaychhaba0001-sys/openbench-ai](https://github.com/lakshaychhaba0001-sys/openbench-ai) — LLM benchmarking platform. [PR #233](https://github.com/lakshaychhaba0001-sys/openbench-ai/pull/233) (open).
-- [JTHCode/secretguard](https://github.com/JTHCode/secretguard) — secret-blocking hooks for coding assistants. [PR #19](https://github.com/JTHCode/secretguard/pull/19) and [PR #20](https://github.com/JTHCode/secretguard/pull/20) (open).
-- [connabyss/trawl](https://github.com/connabyss/trawl) — stack language for hunting integer patterns. [PR #98](https://github.com/connabyss/trawl/pull/98) (open).
+- [JTHCode/secretguard](https://github.com/JTHCode/secretguard) — secret-blocking hooks. [PR #19](https://github.com/JTHCode/secretguard/pull/19), [#20](https://github.com/JTHCode/secretguard/pull/20), [#21](https://github.com/JTHCode/secretguard/pull/21) and [#26](https://github.com/JTHCode/secretguard/pull/26) (open).
+- [stelladream/textkit](https://github.com/stelladream/textkit) — tiny Korean-language text helpers. [PR #24](https://github.com/stelladream/textkit/pull/24) (open).
 - [subcent-si/subcent](https://github.com/subcent-si/subcent) — spend guardrails for agents. [PR #23](https://github.com/subcent-si/subcent/pull/23) (open).
 - [py-pdf/pypdf](https://github.com/py-pdf/pypdf) — PDF manipulation library. [PR #4577](https://github.com/py-pdf/pypdf/pull/4577) (closed, not merged).
 
